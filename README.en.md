@@ -4,6 +4,13 @@ English · [简体中文](README.md)
 
 A static Three.js interactive Moon experience with an orbitable, zoomable lunar model, directional lighting, cinematic tone mapping and a slowly drifting star field.
 
+
+## First visit
+
+Start the local server below and open `http://127.0.0.1:8000/`. Wait for the loading overlay to disappear, then drag the Moon to look around it and scroll/pinch to zoom. Resize the window: the scene should continue to fill the viewport. There is no account, settings service or saved simulation state.
+
+**If it stays on the loading screen or the Moon is missing:** verify the browser can load Three.js r128, OrbitControls and the remote lunar texture, and that WebGL is available. Check the Developer Tools console/Network panel for blocked CDN or image requests. Reopening the local URL does not make externally hosted textures available offline; use a reliable network instead.
+
 ## Interactions
 
 - Drag to orbit and scroll to zoom; touch gestures are handled by OrbitControls.
